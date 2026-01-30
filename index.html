@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"  content="width=device-width,initial-scale=1.0">
+        <title>I Am Vijayalakshmi</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <style>
+            body{
+                background-color: rgb(57, 57, 201);
+            }
+        .container{
+            width: 350px;
+           font-size: 30px;
+           background-color: #dfe1eb;
+           color:black;
+           border-radius: 10px;
+           padding:40px;
+           margin-top: 100px;
+           margin-left: 450px;
+           box-shadow: 0 12px 30px rgba(0,0,0,1);
+        }
+    </style>
+
+    <body align="center">
+        <div class="container">
+        <h1>Calculator</h1>
+        
+        <label for="Num1:">Num1:</label>
+        <input type="text" placeholder="Num1" id="Num1">
+        <label for="Num2:">Num2:</label>
+        <input type="text" placeholder="Num2" id="Num2">
+        
+        <br>
+        <br>
+        <button onclick="cal('add')">+</button>
+        <button onclick="cal('sub')">-</button>
+        <button onclick="cal('mul')">*</button>
+        <button onclick="cal('div')">/</button>
+        <br>
+        <br>
+        <label for="Result">Result:</label>
+        <input type="text" placeholder="Result:" id="Result">
+        </div>
+        <script>
+            function cal(operation){
+            const n1=parseFloat(document.getElementById("Num1").value);
+            const n2=parseFloat(document.getElementById("Num2").value);
+            var result;
+            switch(operation){
+                case 'add':
+                    result=n1+n2;
+                    break;
+                    case 'sub':
+                    result=n1-n2;
+                    break;
+                    case 'mul':
+                    result=n1*n2;
+                    break;
+                    case 'div':
+                    result=n1/n2;
+                    break;
+                }
+                document.getElementById("Result").value=result;
+            }
+            </script>
+            </body>
+            </head>
+
+
+
